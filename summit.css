@@ -156,12 +156,16 @@ bdi,a[href^=tel],a[href^=mailto]{unicode-bidi:isolate}a[href^=tel]{direction:ltr
 .photo{--dir:90deg;background-color:var(--ink);background-repeat:no-repeat;background-size:auto,cover;color:#fff}[dir=rtl] .photo{--dir:270deg}
 .sunset{background-image:linear-gradient(var(--dir),rgba(10,38,32,.86),rgba(10,38,32,.5) 45%,rgba(10,38,32,0) 78%),url(summit/paris-sunset.jpg);background-size:auto,max(128%,1500px) auto;background-position:0 0,0 62%}
 [dir=rtl] .sunset{background-size:auto,max(150%,1500px) auto;background-position:0 0,100% 62%}
-.seine{background-image:linear-gradient(var(--dir),rgba(10,38,32,.88),rgba(10,38,32,.45) 55%,rgba(10,38,32,.05)),url(summit/paris-seine.jpg);background-position:0 0,50% 45%}
-.toits{background-image:linear-gradient(var(--dir),rgba(10,38,32,.88),rgba(10,38,32,.5) 55%,rgba(10,38,32,.1)),url(summit/paris-toits.jpg);background-size:auto,max(150%,1100px) auto;background-position:0 0,0 60%}
+.photo.page .wrap{min-height:470px;display:flex;flex-direction:column;justify-content:flex-end;padding-block:120px 52px}
+.seine{background-image:linear-gradient(var(--dir),rgba(10,38,32,.9),rgba(10,38,32,.6) 50%,rgba(10,38,32,0) 85%),url(summit/paris-seine.jpg);background-size:auto,max(125%,900px) auto;background-position:0 0,0 48%}[dir=rtl] .seine{background-position:0 0,100% 48%}
+.toits{--w:920px;background-image:linear-gradient(var(--dir),#17302d calc(100% - var(--w)),rgba(23,48,45,.62) calc(100% - var(--w)*.72),rgba(23,48,45,.12) calc(100% - var(--w)*.4)),url(summit/paris-toits.jpg);background-size:auto,var(--w) auto;background-position:0 0,100% 42%}[dir=rtl] .toits{background-position:0 0,0 42%}
 .pont{background-image:linear-gradient(var(--dir),rgba(10,38,32,.88),rgba(10,38,32,.45) 55%,rgba(10,38,32,.05)),url(summit/paris-pont.jpg);background-position:0 0,50% 30%}
 .gala.bridge{background-image:linear-gradient(var(--dir),rgba(10,30,26,.85),rgba(10,30,26,.4) 50%,rgba(10,30,26,0)),url(summit/paris-gala.jpg);background-position:0 0,50% 70%}
 .night.bridge{background-image:linear-gradient(rgba(10,30,26,0) 25%,rgba(10,30,26,.9) 68%),url(summit/paris-gala.jpg);background-position:0 0,82% 50%}
 .photo h1,.photo h2{text-wrap:balance}.hero.photo .btn:not(.btn-line){background:var(--brass);border-color:var(--brass);color:var(--ink)}.hero.photo .btn:not(.btn-line):hover{background:#fff;border-color:#fff}
 .hero.photo .btn-line{color:#fff;border-color:#fff}.hero.photo .btn-line:hover{background:#fff;color:var(--ink)}.photo :focus-visible{outline-color:#fff}
-@media(max-width:1180px){.photo.page{background-position:0 0,65% 50%}}
-@media(max-width:900px){.hero.photo .wrap{padding-block:330px 48px}.sunset,[dir=rtl] .sunset{background-image:linear-gradient(rgba(10,38,32,0) 20%,rgba(10,38,32,.88) 58%),url(summit/paris-sunset.jpg);background-size:auto,auto 100%;background-position:0 0,66% 0}.photo.page{background-size:auto,cover}.photo.page .wrap{padding-block:170px 48px}}
+@media(max-width:900px){.hero.photo .wrap{padding-block:330px 48px}
+.sunset,[dir=rtl] .sunset{background-image:linear-gradient(rgba(10,38,32,0) 22%,#0a2620 calc(max(62%,67vw) - 4px)),url(summit/paris-sunset.jpg);background-size:auto,auto max(62%,67vw);background-position:0 0,66% 0;background-color:#0a2620}
+.photo.page .wrap{padding-block:270px 44px}
+.seine,.toits,.pont,[dir=rtl] .seine,[dir=rtl] .toits{background-image:linear-gradient(rgba(10,38,32,.05) 25%,rgba(10,38,32,.93) 62%),var(--ph);background-size:auto,cover;background-position:0 0,var(--px,60%) 0}
+.seine{--ph:url(summit/paris-seine.jpg);--px:66%}.toits{--ph:url(summit/paris-toits.jpg);--px:22%}.pont{--ph:url(summit/paris-pont.jpg);--px:88%}}
