@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteRule ^(programme|speakers|sponsors)\.html$ /summit/$1.html [R=302,L]
+RewriteRule ^(fr|ar)/(programme|speakers|sponsors)\.html$ /summit/$1/$2.html [R=302,L]
