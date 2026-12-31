@@ -170,7 +170,7 @@ bdi,a[href^=tel],a[href^=mailto]{unicode-bidi:isolate}a[href^=tel]{direction:ltr
 .seine,.toits,.pont,[dir=rtl] .seine,[dir=rtl] .toits{background-image:linear-gradient(rgba(10,38,32,.05) 25%,rgba(10,38,32,.93) 62%),var(--ph);background-size:auto,cover;background-position:0 0,var(--px,60%) 0}
 .seine{--ph:url(summit/paris-seine.jpg);--px:66%}.toits{--ph:url(summit/paris-toits.jpg);--px:22%}.pont{--ph:url(summit/paris-pont.jpg);--px:88%}}
 /* Islamic architecture photographs, advisory pages */
-.icg-hero.photo{background-color:#0a2620}.icg-hero.photo .wrap{display:flex;align-items:center}.icg-hero.photo .wrap>div{max-width:min(60%,800px)}
+.icg-hero.photo{background-color:#0a2620}.icg-hero.photo .wrap{display:flex;align-items:center}.icg-hero.photo .wrap>div{max-width:min(60%,800px);padding-block:80px}
 .alhambra{--w:max(1240px,88vw);background-image:linear-gradient(90deg,#0a2620 calc(77vw - var(--w)*.49),rgba(10,38,32,.8) 48vw,rgba(10,38,32,0) 70vw),url(islam-alhambra.jpg);background-size:auto,var(--w) auto;background-position:0 0,calc(77vw - var(--w)*.49) 22%}
 [dir=rtl] .alhambra{background-image:linear-gradient(270deg,#0a2620 calc(77vw - var(--w)*.51),rgba(10,38,32,.8) 48vw,rgba(10,38,32,0) 70vw),url(islam-alhambra.jpg);background-position:0 0,calc(23vw - var(--w)*.49) 22%}
 .dome{margin-top:44px;width:min(100%,400px);aspect-ratio:4/5;border-radius:50% 50% 0 0/40% 40% 0 0;background:url(islam-ispahan.jpg) 50% 50%/auto 128%}
