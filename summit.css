@@ -176,9 +176,9 @@ bdi,a[href^=tel],a[href^=mailto]{unicode-bidi:isolate}a[href^=tel]{direction:ltr
 .dome{margin-top:44px;width:min(100%,400px);aspect-ratio:4/5;border-radius:50% 50% 0 0/40% 40% 0 0;background:url(islam-ispahan.jpg) 50% 50%/auto 128%}
 .sect>.photo .wrap{min-height:560px;display:flex;flex-direction:column;justify-content:flex-end;padding-block:120px 60px}.sect h2{max-width:11em}.sect>.photo p{max-width:44ch;margin-top:20px;font-size:1.1875rem}.sect>.wrap{padding-block:clamp(56px,6vw,88px) clamp(72px,8vw,120px)}
 .courtyard{background-image:linear-gradient(var(--dir),rgba(10,38,32,.93),rgba(10,38,32,.66) 45%,rgba(10,38,32,0) 82%),url(islam-marrakech.jpg);background-position:0 0,50% 78%}
-.muqarnas{background-image:linear-gradient(rgba(10,32,28,.87),rgba(10,32,28,.93)),url(islam-muqarnas.jpg);background-position:0 0,50% 30%}
-.taj{background-image:linear-gradient(var(--dir),rgba(10,30,26,.94),rgba(10,30,26,.72) 45%,rgba(10,30,26,.12) 90%),url(islam-taj.jpg);background-position:0 0,50% 12%}.taj .wrap{min-height:420px}.taj .mail{color:#fff}
-.ticket.sunset{color:#fff;background-size:auto,cover;background-position:0 0,50% 70%;min-height:440px}[dir=rtl] .ticket.sunset{background-size:auto,cover;background-position:0 0,50% 70%}.ticket.sunset .btn{background:var(--brass);border-color:var(--brass);color:var(--ink)}.ticket.sunset:hover .btn{background:#fff;border-color:#fff}
+.muqarnas{background-image:linear-gradient(rgba(10,32,28,.76),rgba(10,32,28,.88)),url(islam-muqarnas.jpg);background-position:0 0,50% 30%}
+.taj{background-image:linear-gradient(var(--dir),rgba(10,30,26,.94),rgba(10,30,26,.74) 45%,rgba(10,30,26,.5)),url(islam-taj.jpg);background-position:0 0,50% 12%}.taj .wrap{min-height:420px}.taj .mail{color:#fff}
+.ticket.sunset{color:#fff;background-size:auto,cover;background-position:0 0,0 70%;min-height:440px}[dir=rtl] .ticket.sunset{background-size:auto,cover;background-position:0 0,100% 70%}.ticket.sunset .btn{background:var(--brass);border-color:var(--brass);color:var(--ink)}.ticket.sunset:hover .btn{background:#fff;border-color:#fff}
 @media(max-width:900px){.icg-hero.photo .wrap>div{max-width:none;padding-block:330px 52px}
 .alhambra,[dir=rtl] .alhambra{background-image:linear-gradient(rgba(10,38,32,0) 26%,#0a2620 calc(max(58%,67vw) - 4px)),url(islam-alhambra.jpg);background-size:auto,auto max(58%,67vw);background-position:0 0,49% 0}
 .courtyard{background-image:linear-gradient(rgba(10,38,32,.05) 20%,rgba(10,38,32,.94) 66%),url(islam-marrakech.jpg);background-position:0 0,18% 0}
