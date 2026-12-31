@@ -152,3 +152,16 @@ bdi,a[href^=tel],a[href^=mailto]{unicode-bidi:isolate}a[href^=tel]{direction:ltr
 @media(max-width:1360px){.top nav{gap:13px;font-size:1rem}.langs{gap:10px}}
 @media(max-width:1000px){.expert .wrap,.conf .wrap{grid-template-columns:1fr}.steps ol{grid-template-columns:1fr 1fr}}
 @media(max-width:1180px){.top nav{gap:0;font-size:1.0625rem}.langs{gap:18px}.icg-hero .wrap{grid-template-columns:1fr;min-height:0}.icg-hero .wrap>div{padding-block:64px 8px}.arch{width:62%;justify-self:center}.two,.steps ol{grid-template-columns:1fr}.ticket .rosette{opacity:.35}}
+/* Paris photographs, conference pages only */
+.photo{--dir:90deg;background-color:var(--ink);background-repeat:no-repeat;background-size:auto,cover;color:#fff}[dir=rtl] .photo{--dir:270deg}
+.sunset{background-image:linear-gradient(var(--dir),rgba(10,38,32,.86),rgba(10,38,32,.5) 45%,rgba(10,38,32,0) 78%),url(summit/paris-sunset.jpg);background-size:auto,max(128%,1500px) auto;background-position:0 0,0 62%}
+[dir=rtl] .sunset{background-size:auto,max(150%,1500px) auto;background-position:0 0,100% 62%}
+.seine{background-image:linear-gradient(var(--dir),rgba(10,38,32,.88),rgba(10,38,32,.45) 55%,rgba(10,38,32,.05)),url(summit/paris-seine.jpg);background-position:0 0,50% 45%}
+.toits{background-image:linear-gradient(var(--dir),rgba(10,38,32,.88),rgba(10,38,32,.5) 55%,rgba(10,38,32,.1)),url(summit/paris-toits.jpg);background-size:auto,max(150%,1100px) auto;background-position:0 0,0 60%}
+.pont{background-image:linear-gradient(var(--dir),rgba(10,38,32,.88),rgba(10,38,32,.45) 55%,rgba(10,38,32,.05)),url(summit/paris-pont.jpg);background-position:0 0,50% 30%}
+.gala.bridge{background-image:linear-gradient(var(--dir),rgba(10,30,26,.85),rgba(10,30,26,.4) 50%,rgba(10,30,26,0)),url(summit/paris-gala.jpg);background-position:0 0,50% 70%}
+.night.bridge{background-image:linear-gradient(rgba(10,30,26,0) 25%,rgba(10,30,26,.9) 68%),url(summit/paris-gala.jpg);background-position:0 0,82% 50%}
+.photo h1,.photo h2{text-wrap:balance}.hero.photo .btn:not(.btn-line){background:var(--brass);border-color:var(--brass);color:var(--ink)}.hero.photo .btn:not(.btn-line):hover{background:#fff;border-color:#fff}
+.hero.photo .btn-line{color:#fff;border-color:#fff}.hero.photo .btn-line:hover{background:#fff;color:var(--ink)}.photo :focus-visible{outline-color:#fff}
+@media(max-width:1180px){.photo.page{background-position:0 0,65% 50%}}
+@media(max-width:900px){.hero.photo .wrap{padding-block:330px 48px}.sunset,[dir=rtl] .sunset{background-image:linear-gradient(rgba(10,38,32,0) 20%,rgba(10,38,32,.88) 58%),url(summit/paris-sunset.jpg);background-size:auto,auto 100%;background-position:0 0,66% 0}.photo.page{background-size:auto,cover}.photo.page .wrap{padding-block:170px 48px}}
